@@ -10,3 +10,5 @@ ignore:
   - tests
   - tools
   - assets
+required-dependencies:
+  - 1477613-ellesmereui
