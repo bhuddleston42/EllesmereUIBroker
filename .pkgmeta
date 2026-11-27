@@ -11,4 +11,4 @@ ignore:
   - tools
   - assets
 required-dependencies:
-  - 1477613-ellesmereui
+  - ellesmereui
