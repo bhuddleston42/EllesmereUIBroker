@@ -3,6 +3,7 @@
 ## Notes: Opens EllesmereUI settings from Bazooka or another LibDataBroker display.
 ## Author: Baraius
 ## Version: 1.2.0
+## X-Curse-Project-ID: 1836162
 ## Dependencies: EllesmereUI
 ## IconTexture: Interface\AddOns\EllesmereUI\media\eg-logo.tga
 
