@@ -1,26 +1,16 @@
 # EllesmereUI Broker
 
-An EllesmereUI settings launcher for your LibDataBroker display.
+A dedicated LibDataBroker launcher for EllesmereUI settings in WoW Forever.
 
-For **World of Warcraft: Forever** (interface 16001).
+- Left-click opens EllesmereUI options.
+- Lightweight controls for a broker bar such as Bazooka.
+- Place the launcher alongside your other broker-bar controls.
 
-- Open EllesmereUI options from a broker bar.
-- Lightweight dedicated launcher.
-- Preserves the upstream UI suite’s own configuration.
+## Setup
 
-## Requirements
+Requires [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) and a LibDataBroker display. Enable the **EllesmereUI** broker launcher in your display.
 
-EllesmereUI
-
-A LibDataBroker display such as Bazooka is needed to show broker controls.
-
-## Controls
-
-Left-click the EllesmereUI broker launcher.
-
-## Installation
-
-Install through CurseForge or extract the ZIP into your Forever Interface/AddOns folder. Keep the packaged folder name `EllesmereUI_LDB` unchanged; this also preserves existing saved settings. Enable the listed dependencies.
+[Source code](https://github.com/bhuddleston42/EllesmereUIBroker) · [Report an issue](https://github.com/bhuddleston42/EllesmereUIBroker/issues)
 
 ## Publishing
 
