@@ -3,12 +3,19 @@
 A dedicated LibDataBroker launcher for EllesmereUI settings in WoW Forever.
 
 - Left-click opens EllesmereUI options.
-- Lightweight controls for a broker bar such as Bazooka.
 - Place the launcher alongside your other broker-bar controls.
 
 ## Setup
 
-Requires [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) and a LibDataBroker display. Enable the **EllesmereUI** broker launcher in your display.
+Requires [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) and a LibDataBroker display.
+
+## Put it on your bar
+
+A broker is a small icon or live readout from an addon. Choose **EllesmereUI** to open Ellesmere UI settings with one click.
+
+- **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
+- **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
+- **Standalone bars** — Try the new [Broker Warden](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
 
 [Source code](https://github.com/bhuddleston42/EllesmereUIBroker) · [Report an issue](https://github.com/bhuddleston42/EllesmereUIBroker/issues)
 
