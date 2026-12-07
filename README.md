@@ -1,15 +1,17 @@
-# EllesmereUI Broker
+# Ellesmere UI Broker
 
-A dedicated LibDataBroker launcher for EllesmereUI settings in WoW Forever.
+A dedicated LibDataBroker launcher for Ellesmere UI settings in WoW Forever.
 
-- Left-click opens EllesmereUI options.
+![Ellesmere UI settings launcher](https://media.forgecdn.net/attachments/2316/8/ellesmere-broker-png.png)
+
+- Left-click opens Ellesmere UI options.
 - Place the launcher alongside your other broker-bar controls.
 
 ## Setup
 
-Requires [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) and a LibDataBroker display.
+Requires [Ellesmere UI](https://www.curseforge.com/wow/addons/ellesmereui) and a LibDataBroker display.
 
-## Put it on your bar
+## What's a broker?
 
 A broker is a small icon or live readout from an addon. Choose **EllesmereUI** to open Ellesmere UI settings with one click.
 
